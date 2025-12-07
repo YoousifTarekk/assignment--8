@@ -1,0 +1,236 @@
+﻿
+body {
+    background-color: #fff;
+}
+
+.header-bar {
+    border-bottom: 1px solid #f6dec8;
+    background-color: #fff;
+}
+
+.page-bg {
+    background: radial-gradient(circle at 20% 20%, #fff3d9 0, #fff7e8 40%, #fffdf8 70%);
+    min-height: calc(100vh - 72px);
+}
+
+.recipe-card {
+    border-radius: 18px;
+    border: 1px solid #ffe1d4;
+}
+
+.recipe-card .row {
+    min-height: 640px;
+}
+
+.recipe-image {
+    border-radius: 18px 0 0 18px;
+    overflow: hidden;
+}
+
+.object-cover {
+    object-fit: cover;
+}
+
+.rating-pill {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    background: #fff;
+    border-radius: 999px;
+    padding: 8px 14px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.time-card {
+    position: absolute;
+    left: 50%;
+    bottom: 18px;
+    transform: translateX(-50%);
+    background: linear-gradient(135deg, #f7f7f7, #ffffff);
+    padding: 18px 26px;
+    border-radius: 16px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.time-item {
+    text-align: center;
+}
+
+.time-icon {
+    font-size: 1.35rem;
+    margin-bottom: 4px;
+}
+
+.tag-chip {
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+}
+
+.icon-square-btn {
+    width: 46px;
+    height: 46px;
+    border: none;
+    border-radius: 12px;
+    background: #ffe9dc;
+    color: #f05a23;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 18px rgba(240, 90, 35, 0.12);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.icon-square-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 22px rgba(240, 90, 35, 0.2);
+}
+
+.custom-tabs .nav-link {
+    border: none;
+    color: #5b6c7a;
+    padding: 10px 14px;
+    font-weight: 600;
+}
+
+.custom-tabs .nav-link.active {
+    color: #f05a23;
+    border-bottom: 2px solid #f05a23;
+}
+
+.info-panel {
+    background: #fff7ec;
+    border-radius: 12px;
+    padding: 12px 16px;
+    max-height: 330px;
+    overflow-y: auto;
+}
+
+.prep-alert {
+    background: #fff4f4;
+    border: 1px solid #ffc7c7;
+    color: #c0392b;
+    border-radius: 12px;
+    padding: 12px 14px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.prep-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+    background: #ffe4e4;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #c0392b;
+    font-size: 1rem;
+}
+
+.step-badge {
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+    background: #ff7518;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.nutri-card {
+    background: #f7f9fb;
+    border-radius: 12px;
+    padding: 14px 16px;
+    border: 1px solid #eef1f5;
+    width: 100%;
+}
+
+.nutri-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    box-shadow: 0 10px 18px rgba(0, 0, 0, 0.05);
+}
+
+.text-pink {
+    color: #f25693;
+}
+
+.tips-panel {
+    background: #fff8eb;
+}
+
+.tip-item + .tip-item {
+    border-top: 1px solid #ffe6c8;
+}
+
+.tip-icon {
+    width: 28px;
+    height: 28px;
+    background: #ffd79f;
+    color: #a55400;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+}
+
+.try-btn {
+    background: linear-gradient(135deg, #ff6a00, #ff3d2d);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-weight: 700;
+    box-shadow: 0 12px 26px rgba(255, 80, 22, 0.28);
+}
+
+.try-btn:hover {
+    opacity: 0.95;
+}
+
+#nutritionGrid {
+    --bs-gutter-y: 0.75rem;
+    --bs-gutter-x: 0.75rem;
+}
+
+.icon-circle {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ff7a00, #ff4b2b);
+    box-shadow: 0 6px 12px rgba(255, 122, 0, 0.15);
+    color: #fff;
+    font-size: 1.4rem;
+}
+
+.icon-btn {
+    font-size: 1.25rem;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.icon-btn:hover {
+    color: #1f2d3d;
+}
+
+.profile-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #f3a85c;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
